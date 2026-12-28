@@ -1,7 +1,7 @@
 # Savepoint
 App Android y web para el seguimiento y valoración de videojuegos.
 
-Proyecto Intermodular DAW.
+Proyecto Intermodular DAM.
 
 ## Tecnologías
 - Kotlin (app Android)
